@@ -1,0 +1,28 @@
+﻿# Local runtime and secrets
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite3
+.local-browser/
+.local-data/
+.tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Frontend and tooling
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# OS
+*.log

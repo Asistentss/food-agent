@@ -1,0 +1,29 @@
+﻿@startuml
+skinparam componentStyle rectangle
+
+actor "Пользователь" as User
+component "SPA\nVanilla JavaScript" as UI
+component "FastAPI" as API
+component "Python planner" as Planner
+component "Recipe catalog" as Recipes
+component "Store service" as Store
+database "SQLite\nWAL" as DB
+component "Chrome пользователя\nживая сессия" as Chrome
+component "Локальная Qwen\nOllama" as Qwen
+component "Offline admin worker" as Admin
+component "Browser extension\nv2" as Ext
+
+User --> UI
+UI --> API : REST /api/v1
+API --> Planner
+API --> Recipes
+API --> Store
+API --> DB
+Planner --> DB
+Recipes --> DB
+Store --> Chrome : CDP
+API --> Qwen
+Admin --> API : structured JSON
+Qwen ..> Admin : v2: offline only
+Store ..> Ext : v2: zero-knowledge cart
+@enduml

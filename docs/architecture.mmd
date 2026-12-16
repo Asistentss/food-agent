@@ -1,0 +1,14 @@
+﻿flowchart LR
+    User[Пользователь] --> UI[SPA<br/>Vanilla JavaScript]
+    UI -->|REST /api/v1| API[FastAPI]
+    API --> Planner[Python planner]
+    API --> Recipes[Recipe catalog]
+    API --> Store[Store service]
+    API --> DB[(SQLite<br/>WAL)]
+    Planner --> DB
+    Recipes --> DB
+    Store -->|CDP| Chrome[Chrome пользователя<br/>живая сессия]
+    API --> Qwen[Локальная Qwen<br/>через Ollama]
+    Admin[Offline admin worker] -->|structured JSON| API
+    Qwen -.->|v2: только бэк-офис| Admin
+    Store -.->|v2: Chrome extension| Ext[Browser extension]
