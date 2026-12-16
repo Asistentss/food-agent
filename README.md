@@ -280,7 +280,7 @@ ruff
 
 ## Границы и ограничения
 
-Проект — **MVP/инженерный кейс**, а не медицинский сервис.
+Проект - **MVP/инженерный кейс**, а не медицинский сервис.
 
 Сейчас:
 
@@ -297,16 +297,8 @@ ruff
 
 ## Лицензии
 
-- **Код** — [MIT](LICENSE).
-- **Документация, схемы и demo-контент** — [CC BY 4.0](LICENSE-DOCS).
+- **Код** - [MIT](LICENSE).
+- **Документация, схемы и demo-контент** - [CC BY 4.0](LICENSE-DOCS).
 
 Demo-данные синтетические. Названия магазинов, SKU, цены и профили в публичной витрине обезличены.
 
-### Публикация demo
-
-1. Откройте **Settings → Pages** в GitHub.
-2. В **Build and deployment** выберите **GitHub Actions**.
-3. После пуша в `main` workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) опубликует содержимое `demo/`.
-4. Ожидаемый адрес: `https://asistentss.github.io/food-agent/`.
-
-Demo не требует backend, базы данных или секретов.
